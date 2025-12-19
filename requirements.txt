@@ -1,0 +1,4 @@
+# Scientific Calculator Dependencies
+
+# CustomTkinter - Modern UI framework for Python
+customtkinter>=5.2.0
